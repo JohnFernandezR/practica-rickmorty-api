@@ -25,8 +25,8 @@ Complete esta tabla antes de comenzar:
 
 | Integrante | Usuario GitHub | Desafíos |
 |------------|----------------|----------|
-|    John Fernandez        | JohnFernandezR               | 1 y 3    |
-|    Juan Pablo Cid       |  jcidvidal         | 2 y 4    |
+|    John Fernandez        | JohnFernandezR               | 1, 3 y 5  |
+|    Juan Pablo Cid       |  jcidvidal         | 2, 4 y 6   |
 
 
 ## Con Docker y Docker Compose
