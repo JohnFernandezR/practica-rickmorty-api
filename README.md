@@ -27,3 +27,21 @@ Complete esta tabla antes de comenzar:
 |------------|----------------|----------|
 |    John Fernandez        | JohnFernandezR               | 1 y 3    |
 |    Juan Pablo Cid       |  jcidvidal         | 2 y 4    |
+
+
+## Con Docker y Docker Compose
+
+Copiar el archivo de variables de entorno de ejemplo:
+
+```bash
+cp .env.example .env
+```
+Levantar el servicio localmente:
+```bash
+docker compose up -d --build
+```
+
+Ejecutar directamente desde GitHub Container Registry (GHCR):
+```bash
+docker run --rm -p 3001:3001 ghcr.io/johnfernandezr/practica-rickmorty-api:latest
+```
